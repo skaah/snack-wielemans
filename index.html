@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Wielemans | Votre snack de quartier à Forest</title>
+    <meta name="description" content="Snack Wielemans - Votre snack de quartier à Forest. Avenue Wielemans Ceuppens 26, 1190 Forest. Réservation et menu en ligne.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-bg { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1561758033-d8f67f0c3a9a?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; }
+        .brand-bg { background-color: #2563EB; }
+        .brand-text { color: #2563EB; }
+        .brand-border { border-color: #2563EB; }
+        .brand-hover:hover { background-color: #1E3A8A; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+    <!-- Navbar -->
+    <nav class="bg-white/95 backdrop-blur shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold brand-text" style="font-family: 'Playfair Display', serif;">Snack Wielemans</a>
+            <div class="hidden md:flex gap-6 text-sm font-medium">
+                <a href="#about" class="hover:text-stone-500 transition">À propos</a>
+                <a href="#specialties" class="hover:text-stone-500 transition">Spécialités</a>
+                <a href="#contact" class="hover:text-stone-500 transition">Contact</a>
+            </div>
+            <a href="tel:+32472386526" class="brand-bg text-white px-5 py-2 rounded-full text-sm font-semibold brand-hover transition shadow-md">Commander</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-bg h-[70vh] flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl text-white">
+            <p class="text-sm md:text-base tracking-widest uppercase mb-4 opacity-90">1190 Forest, Bruxelles</p>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Snack Wielemans</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 opacity-95">Votre snack de quartier à Forest</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+32472386526" class="brand-bg text-white px-8 py-3 rounded-full font-semibold text-lg brand-hover transition shadow-lg">Commander</a>
+                <a href="tel:+32 472 38 65 26" class="bg-white/20 backdrop-blur text-white border border-white/40 px-8 py-3 rounded-full font-semibold text-lg hover:bg-white/30 transition">+32 472 38 65 26</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="py-20 px-4 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 brand-text">Notre histoire</h2>
+        <p class="text-lg md:text-xl text-stone-600 leading-relaxed">Snack Wielemans, c'est le goût authentique du snack de quartier à Forest. Kebabs, burgers, frites croustillantes et sauces maison : nous vous accueillons dans une ambiance conviviale et sans chichis, du mardi au dimanche.</p>
+    </section>
+
+    <!-- Specialties -->
+    <section id="specialties" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center brand-text">Nos spécialités</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-stone-50 p-6 rounded-2xl border-l-4 brand-border hover:shadow-md transition"><h3 class="text-xl font-bold mb-2 brand-text">Kebab maison</h3></div>
+<div class="bg-stone-50 p-6 rounded-2xl border-l-4 brand-border hover:shadow-md transition"><h3 class="text-xl font-bold mb-2 brand-text">Burgers frais</h3></div>
+<div class="bg-stone-50 p-6 rounded-2xl border-l-4 brand-border hover:shadow-md transition"><h3 class="text-xl font-bold mb-2 brand-text">Frites croustillantes</h3></div>
+<div class="bg-stone-50 p-6 rounded-2xl border-l-4 brand-border hover:shadow-md transition"><h3 class="text-xl font-bold mb-2 brand-text">Sauces maison</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Info -->
+    <section id="contact" class="py-20 bg-stone-100">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-10 brand-text">Infos pratiques</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">📍</div>
+                    <h3 class="font-semibold mb-2">Adresse</h3>
+                    <p class="text-stone-600">Avenue Wielemans Ceuppens 26, 1190 Forest</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">🕒</div>
+                    <h3 class="font-semibold mb-2">Horaires</h3>
+                    <p class="text-stone-600">Mar-Dim: 11h30-14h30 & 17h30-22h30</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">📞</div>
+                    <h3 class="font-semibold mb-2">Téléphone</h3>
+                    <p class="text-stone-600"><a href="tel:+32 472 38 65 26" class="brand-text hover:underline">+32 472 38 65 26</a></p>
+                </div>
+            </div>
+            <a href="tel:+32472386526" class="inline-block brand-bg text-white px-10 py-4 rounded-full font-semibold text-lg brand-hover transition shadow-lg">Commander</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-8 text-center text-sm">
+        <p>&copy; 2026 Snack Wielemans. Tous droits réservés.</p>
+        <p class="mt-2">1190 Forest, Bruxelles, Belgique</p>
+    </footer>
+</body>
+</html>
